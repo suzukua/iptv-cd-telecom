@@ -1,4 +1,4 @@
-# 🎬 成都/四川 IPTV 直播源
+# 🎬 成都/四川 移动、电信、联通 IPTV 直播源
 
 ![badge](https://github.com/suzukua/iptv-cd-telecom/actions/workflows/cloudflare-pages.yml/badge.svg)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
