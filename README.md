@@ -1,10 +1,11 @@
-# 🎬 成都/四川电信 IPTV 直播源
+# 🎬 成都/四川 IPTV 直播源
 
 ![badge](https://github.com/suzukua/iptv-cd-telecom/actions/workflows/cloudflare-pages.yml/badge.svg)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-> 📺 **IPTV 机顶盒替代方案** | 支持回看、时移 | 每周不定时更新  
-> 📅 **更新时间**：2026-12-17 07:11:14 | 共 **155** 条频道信息
+> 📺 **IPTV 机顶盒替代方案** | 支持回看、时移 | 每周不定时更新
+> 📡 **运营商**：成都电信、移动、联通
+> 📅 **更新时间**：按运营商节目单及回源地址定期更新
 
 ---
 
@@ -12,7 +13,7 @@
 
 - 🎬 **广泛兼容**：支持 tvbox、KODI、fileball、APTV、mytv-android 等主流播放器
 - 🔄 **回看时移**：支持节目回看和时移功能，不错过精彩内容
-- 📡 **灵活接入**：提供官方单播源、组播转单播（udpxy/msd_lite/rtp2httpd）多种方式
+- 📡 **灵活接入**：提供官方单播源、移动 CMCC、联通 CU 以及组播转单播（udpxy/msd_lite/rtp2httpd）多种方式
 - 🎯 **4K 超清**：已解决部分 4K 频道播放问题，享受超高清画质
 - 📺 **完整节目单**：每天多次更新 EPG，覆盖央视、卫视超 100 套频道
 - 🔍 **智能过滤**：支持关键字黑名单过滤频道，屏蔽不需要的内容
@@ -23,19 +24,19 @@
 
 ### 🚀 方式一：官方单播源（推荐新手）
 
-直接复制以下地址到播放器（直播支持时移）[IPTV网关参考配置](https://github.com/suzukua/asus-router-shell/blob/main/scripts/iptv.script#L65-L66)：
+直接复制对应运营商地址到播放器（直播支持时移）[IPTV网关参考配置](https://github.com/suzukua/asus-router-shell/blob/main/scripts/iptv.script#L65-L66)：
 
-**标准版（推荐）：**
+**成都电信官方单播源：**
 ```
 https://iptv.zsdc.eu.org/home/iptv.m3u8
 ```
 
-**APTV 兼容版：**
+**成都电信 APTV 兼容版：**
 ```
 https://iptv.zsdc.eu.org/home/apt_iptv.m3u8
 ```
 
-> 💡 **提示**：两个版本都支持时移功能，APTV 版针对时区兼容性进行了优化
+> 💡 **提示**：移动和联通节目单仅支持通过下方动态代理地址获取，不能直接访问固定 m3u8 清单。代理会将组播地址转换为你指定的 udpxy/msd_lite 地址。
 
 ---
 
@@ -47,6 +48,25 @@ https://iptv.zsdc.eu.org/home/apt_iptv.m3u8
 
 ```
 https://iptv.zsdc.eu.org/udpxy/[ip:port]?[参数]
+https://iptv.zsdc.eu.org/udpxy/[ip:port]/cmcc?[参数]
+https://iptv.zsdc.eu.org/udpxy/[ip:port]/cu?[参数]
+```
+
+第一种地址对应电信节目单，`/cmcc` 对应移动组播节目单，`/cu` 对应联通组播节目单。代理会把节目单中的默认地址替换为本机代理地址。
+
+#### 📺 固定节目单与运营商地址
+
+| 运营商 | 固定源地址 | 默认组播转单播前缀 | 典型组播范围 |
+|---|---|---|---|
+| 电信 | `https://iptv.zsdc.eu.org/home/udpxy_iptv.m3u8` | `http://192.168.100.1:4022/udp/` | `239.94.x.x:5140` |
+| 移动 CMCC | 仅通过动态代理提供（`/cmcc`） | 动态代理地址替换为指定 IP 和端口 | `239.11.x.x:5140` |
+| 联通 CU | 仅通过动态代理提供（`/cu`） | 动态代理地址替换为指定 IP 和端口 | `239.0.0.x:5140` |
+
+电信固定节目单中的地址会直接请求 `192.168.100.1:4022`。移动和联通只能使用动态代理地址，代理会按指定的代理地址替换节目单中的默认地址：
+
+```
+https://iptv.zsdc.eu.org/udpxy/192.168.100.2:4022/cmcc
+https://iptv.zsdc.eu.org/udpxy/192.168.100.2:4022/cu
 ```
 
 #### 🎯 使用示例
@@ -55,6 +75,12 @@ https://iptv.zsdc.eu.org/udpxy/[ip:port]?[参数]
 ```
 https://iptv.zsdc.eu.org/udpxy/192.168.100.2:4022
 https://iptv.zsdc.eu.org/udpxy/https-192.168.100.2:4022
+```
+
+**移动或联通基础用法：**
+```
+https://iptv.zsdc.eu.org/udpxy/192.168.100.2:4022/cmcc
+https://iptv.zsdc.eu.org/udpxy/192.168.100.2:4022/cu
 ```
 
 **示例 2 - APTV + FCC + RTSP 代理：**

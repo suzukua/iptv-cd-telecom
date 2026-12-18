@@ -1,0 +1,205 @@
+#EXTM3U name="成都移动IPTV" x-tvg-url="https://epg.zsdc.eu.org/t.xml.gz"
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://iptv.zsdc.eu.org/logo/CCTV1.png" group-title="CCTV",CCTV-1
+http://192.168.100.1:4022/udp/239.11.0.65:5140
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" tvg-logo="https://iptv.zsdc.eu.org/logo/CCTV2.png" group-title="CCTV",CCTV-2
+http://192.168.100.1:4022/udp/239.11.0.108:5140
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" tvg-logo="https://iptv.zsdc.eu.org/logo/CCTV3.png" group-title="CCTV",CCTV-3
+http://192.168.100.1:4022/udp/239.11.0.101:5140
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="https://iptv.zsdc.eu.org/logo/CCTV4.png" group-title="CCTV",CCTV-4
+http://192.168.100.1:4022/udp/239.11.0.109:5140
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://iptv.zsdc.eu.org/logo/CCTV5.png" group-title="CCTV",CCTV-5
+http://192.168.100.1:4022/udp/239.11.0.100:5140
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" tvg-logo="https://iptv.zsdc.eu.org/logo/CCTV6.png" group-title="CCTV",CCTV-6
+http://192.168.100.1:4022/udp/239.11.0.102:5140
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" tvg-logo="https://iptv.zsdc.eu.org/logo/CCTV7.png" group-title="CCTV",CCTV-7
+http://192.168.100.1:4022/udp/239.11.0.110:5140
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" tvg-logo="https://iptv.zsdc.eu.org/logo/CCTV8.png" group-title="CCTV",CCTV-8
+http://192.168.100.1:4022/udp/239.11.0.103:5140
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" tvg-logo="https://iptv.zsdc.eu.org/logo/CCTV9.png" group-title="CCTV",CCTV-9
+http://192.168.100.1:4022/udp/239.11.0.111:5140
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" tvg-logo="https://iptv.zsdc.eu.org/logo/CCTV10.png" group-title="CCTV",CCTV-10
+http://192.168.100.1:4022/udp/239.11.0.112:5140
+#EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" tvg-logo="https://iptv.zsdc.eu.org/logo/CCTV11.png" group-title="CCTV",CCTV-11
+http://192.168.100.1:4022/udp/239.11.0.22:5140
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" tvg-logo="https://iptv.zsdc.eu.org/logo/CCTV12.png" group-title="CCTV",CCTV-12
+http://192.168.100.1:4022/udp/239.11.0.113:5140
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" tvg-logo="https://iptv.zsdc.eu.org/logo/CCTV13.png" group-title="CCTV",CCTV-13
+http://192.168.100.1:4022/udp/239.11.0.24:5140
+#EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" tvg-logo="https://iptv.zsdc.eu.org/logo/CCTV14.png" group-title="CCTV",CCTV-14
+http://192.168.100.1:4022/udp/239.11.0.114:5140
+#EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" tvg-logo="https://iptv.zsdc.eu.org/logo/CCTV15.png" group-title="CCTV",CCTV-15
+http://192.168.100.1:4022/udp/239.11.0.26:5140
+#EXTINF:-1 tvg-id="CGTN纪录" tvg-name="CGTN纪录" group-title="其他",CGTN-纪录
+http://192.168.100.1:4022/udp/239.11.0.138:5140
+#EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" tvg-logo="https://iptv.zsdc.eu.org/logo/CCTV17.png" group-title="CCTV",CCTV-17
+http://192.168.100.1:4022/udp/239.11.0.107:5140
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="https://iptv.zsdc.eu.org/logo/CCTV5+.png" group-title="CCTV",CCTV5+
+http://192.168.100.1:4022/udp/239.11.0.241:5140
+#EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV4K" tvg-logo="https://iptv.zsdc.eu.org/logo/CCTV4K.png" group-title="CCTV",CCTV-4K
+http://192.168.100.1:4022/udp/239.11.0.61:5140
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视4K" tvg-logo="https://iptv.zsdc.eu.org/logo/四川卫视4K.png" group-title="卫视",四川卫视4K
+http://192.168.100.1:4022/udp/239.11.0.43:5140
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视4K" tvg-logo="https://iptv.zsdc.eu.org/logo/湖南卫视4K.png" group-title="卫视",湖南卫视4K
+http://192.168.100.1:4022/udp/239.11.0.87:5140
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视4K" tvg-logo="https://iptv.zsdc.eu.org/logo/江苏卫视4K.png" group-title="卫视",江苏卫视4K
+http://192.168.100.1:4022/udp/239.11.0.88:5140
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视4K" tvg-logo="https://iptv.zsdc.eu.org/logo/浙江卫视4K.png" group-title="卫视",浙江卫视4K
+http://192.168.100.1:4022/udp/239.11.0.89:5140
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视4K" tvg-logo="https://iptv.zsdc.eu.org/logo/东方卫视4K.png" group-title="卫视",东方卫视4K
+http://192.168.100.1:4022/udp/239.11.0.90:5140
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视4K" tvg-logo="https://iptv.zsdc.eu.org/logo/山东卫视4K.png" group-title="卫视",山东卫视4K
+http://192.168.100.1:4022/udp/239.11.0.91:5140
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视4K" tvg-logo="https://iptv.zsdc.eu.org/logo/北京卫视4K.png" group-title="卫视",北京卫视4K
+http://192.168.100.1:4022/udp/239.10.0.91:5140
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视4K" tvg-logo="https://iptv.zsdc.eu.org/logo/广东卫视4K.png" group-title="卫视",广东卫视4K
+http://192.168.100.1:4022/udp/239.10.0.94:5140
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视4K" tvg-logo="https://iptv.zsdc.eu.org/logo/深圳卫视4K.png" group-title="卫视",深圳卫视4K
+http://192.168.100.1:4022/udp/239.10.0.93:5140
+#EXTINF:-1 tvg-id="CCTV-16-4K" tvg-name="CCTV-16" tvg-logo="https://iptv.zsdc.eu.org/logo/CCTV16.png" group-title="CCTV",CCTV-16
+http://192.168.100.1:4022/udp/239.11.0.67:5140
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/湖南卫视.png" group-title="卫视",湖南卫视
+http://192.168.100.1:4022/udp/239.11.0.119:5140
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/浙江卫视.png" group-title="卫视",浙江卫视
+http://192.168.100.1:4022/udp/239.11.0.70:5140
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/江苏卫视.png" group-title="卫视",江苏卫视
+http://192.168.100.1:4022/udp/239.11.0.76:5140
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/东方卫视.png" group-title="卫视",东方卫视
+http://192.168.100.1:4022/udp/239.11.0.68:5140
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/北京卫视.png" group-title="卫视",北京卫视
+http://192.168.100.1:4022/udp/239.11.0.121:5140
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/广东卫视.png" group-title="卫视",广东卫视
+http://192.168.100.1:4022/udp/239.11.0.115:5140
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/深圳卫视.png" group-title="卫视",深圳卫视高清
+http://192.168.100.1:4022/udp/239.11.0.71:5140
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/四川卫视.png" group-title="卫视",四川卫视
+http://192.168.100.1:4022/udp/239.11.0.78:5140
+#EXTINF:-1 tvg-id="四川经济" tvg-name="四川经济" group-title="四川",四川经济
+http://192.168.100.1:4022/udp/239.11.0.2:5140
+#EXTINF:-1 tvg-id="四川文化旅游" tvg-name="四川文化旅游" group-title="四川",四川文化旅游
+http://192.168.100.1:4022/udp/239.11.0.3:5140
+#EXTINF:-1 tvg-id="四川乡村" tvg-name="四川乡村" tvg-logo="https://iptv.zsdc.eu.org/logo/四川乡村.png" group-title="四川",四川乡村
+http://192.168.100.1:4022/udp/239.11.0.4:5140
+#EXTINF:-1 tvg-id="四川新闻资讯" tvg-name="四川新闻资讯" group-title="四川",四川新闻资讯
+http://192.168.100.1:4022/udp/239.11.0.5:5140
+#EXTINF:-1 tvg-id="四川妇女儿童" tvg-name="四川妇女儿童" group-title="四川",四川妇女儿童
+http://192.168.100.1:4022/udp/239.11.0.8:5140
+#EXTINF:-1 tvg-id="四川科教" tvg-name="四川科教" group-title="四川",四川科教
+http://192.168.100.1:4022/udp/239.11.0.194:5140
+#EXTINF:-1 tvg-id="峨眉电影" tvg-name="峨眉电影" tvg-logo="https://iptv.zsdc.eu.org/logo/峨眉电影.png" group-title="四川",峨眉电影
+http://192.168.100.1:4022/udp/239.11.0.11:5140
+#EXTINF:-1 tvg-id="四川影视文艺-高清" tvg-name="四川影视文艺-高清" group-title="四川",四川影视文艺-高清
+http://192.168.100.1:4022/udp/239.11.0.77:5140
+#EXTINF:-1 tvg-id="康巴卫视" tvg-name="康巴卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/康巴卫视.png" group-title="卫视",康巴卫视
+http://192.168.100.1:4022/udp/239.11.0.10:5140
+#EXTINF:-1 tvg-id="CDTV1" tvg-name="CDTV1" tvg-logo="https://iptv.zsdc.eu.org/logo/CDTV1.png" group-title="四川",CDTV1
+http://192.168.100.1:4022/udp/239.10.0.11:5140
+#EXTINF:-1 tvg-id="CDTV2" tvg-name="CDTV2" tvg-logo="https://iptv.zsdc.eu.org/logo/CDTV2.png" group-title="四川",CDTV2
+http://192.168.100.1:4022/udp/239.10.0.12:5140
+#EXTINF:-1 tvg-id="CDTV3" tvg-name="CDTV3" tvg-logo="https://iptv.zsdc.eu.org/logo/CDTV3.png" group-title="四川",CDTV3
+http://192.168.100.1:4022/udp/239.10.0.13:5140
+#EXTINF:-1 tvg-id="CDTV4" tvg-name="CDTV4" tvg-logo="https://iptv.zsdc.eu.org/logo/CDTV4.png" group-title="四川",CDTV4
+http://192.168.100.1:4022/udp/239.10.0.14:5140
+#EXTINF:-1 tvg-id="CDTV5" tvg-name="CDTV5" tvg-logo="https://iptv.zsdc.eu.org/logo/CDTV5.png" group-title="四川",CDTV5
+http://192.168.100.1:4022/udp/239.10.0.15:5140
+#EXTINF:-1 tvg-id="CDTV6" tvg-name="CDTV6" tvg-logo="https://iptv.zsdc.eu.org/logo/CDTV6.png" group-title="四川",CDTV6
+http://192.168.100.1:4022/udp/239.10.0.16:5140
+#EXTINF:-1 tvg-id="CDTV8" tvg-name="CDTV8" group-title="四川",CDTV8
+http://192.168.100.1:4022/udp/239.10.0.33:5140
+#EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="https://iptv.zsdc.eu.org/logo/金鹰卡通.png" group-title="其他",金鹰卡通
+http://192.168.100.1:4022/udp/239.11.0.127:5140
+#EXTINF:-1 tvg-id="卡酷少儿" tvg-name="卡酷少儿" group-title="其他",卡酷少儿
+http://192.168.100.1:4022/udp/239.11.0.129:5140
+#EXTINF:-1 tvg-id="广东嘉佳卡通" tvg-name="广东嘉佳卡通" group-title="其他",广东嘉佳卡通
+http://192.168.100.1:4022/udp/239.11.0.203:5140
+#EXTINF:-1 tvg-id="优漫卡通" tvg-name="优漫卡通" tvg-logo="https://iptv.zsdc.eu.org/logo/优漫卡通.png" group-title="其他",优漫卡通
+http://192.168.100.1:4022/udp/239.11.0.63:5140
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/江西卫视.png" group-title="卫视",江西卫视
+http://192.168.100.1:4022/udp/239.11.0.42:5140
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/重庆卫视.png" group-title="卫视",重庆卫视
+http://192.168.100.1:4022/udp/239.11.0.116:5140
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/天津卫视.png" group-title="卫视",天津卫视
+http://192.168.100.1:4022/udp/239.11.0.123:5140
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/辽宁卫视.png" group-title="卫视",辽宁卫视
+http://192.168.100.1:4022/udp/239.11.0.118:5140
+#EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/东南卫视.png" group-title="卫视",东南卫视
+http://192.168.100.1:4022/udp/239.11.0.41:5140
+#EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/广西卫视.png" group-title="卫视",广西卫视
+http://192.168.100.1:4022/udp/239.11.0.48:5140
+#EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/河北卫视.png" group-title="卫视",河北卫视
+http://192.168.100.1:4022/udp/239.11.0.31:5140
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/山西卫视.png" group-title="卫视",山西卫视
+http://192.168.100.1:4022/udp/239.11.0.32:5140
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/陕西卫视.png" group-title="卫视",陕西卫视
+http://192.168.100.1:4022/udp/239.11.0.54:5140
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/贵州卫视.png" group-title="卫视",贵州卫视
+http://192.168.100.1:4022/udp/239.11.0.51:5140
+#EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/湖北卫视.png" group-title="卫视",湖北卫视
+http://192.168.100.1:4022/udp/239.11.0.74:5140
+#EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/青海卫视.png" group-title="卫视",青海卫视
+http://192.168.100.1:4022/udp/239.11.0.56:5140
+#EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/河南卫视.png" group-title="卫视",河南卫视
+http://192.168.100.1:4022/udp/239.11.0.44:5140
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/山东卫视.png" group-title="卫视",山东卫视
+http://192.168.100.1:4022/udp/239.11.0.73:5140
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/安徽卫视.png" group-title="卫视",安徽卫视
+http://192.168.100.1:4022/udp/239.11.0.117:5140
+#EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/宁夏卫视.png" group-title="卫视",宁夏卫视高清
+http://192.168.100.1:4022/udp/239.11.0.57:5140
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/甘肃卫视.png" group-title="卫视",甘肃卫视
+http://192.168.100.1:4022/udp/239.11.0.55:5140
+#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/西藏卫视.png" group-title="卫视",西藏卫视高清
+http://192.168.100.1:4022/udp/239.11.0.53:5140
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/内蒙古卫视.png" group-title="卫视",内蒙古卫视
+http://192.168.100.1:4022/udp/239.11.0.33:5140
+#EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/吉林卫视.png" group-title="卫视",吉林卫视
+http://192.168.100.1:4022/udp/239.11.0.35:5140
+#EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/新疆卫视.png" group-title="卫视",新疆卫视高清
+http://192.168.100.1:4022/udp/239.11.0.58:5140
+#EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/兵团卫视.png" group-title="卫视",兵团卫视高清
+http://192.168.100.1:4022/udp/239.11.0.204:5140
+#EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/云南卫视.png" group-title="卫视",云南卫视
+http://192.168.100.1:4022/udp/239.11.0.52:5140
+#EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/黑龙江卫视.png" group-title="卫视",黑龙江卫视
+http://192.168.100.1:4022/udp/239.11.0.36:5140
+#EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/延边卫视.png" group-title="卫视",延边卫视
+http://192.168.100.1:4022/udp/239.11.0.206:5140
+#EXTINF:-1 tvg-id="CGTN-英文" tvg-name="CGTN-英文" group-title="CCTV",CGTN-英文
+http://192.168.100.1:4022/udp/239.11.0.245:5140
+#EXTINF:-1 tvg-id="CETV1" tvg-name="CETV1" tvg-logo="https://iptv.zsdc.eu.org/logo/CETV1.png" group-title="其他",中国教育-1
+http://192.168.100.1:4022/udp/239.11.0.139:5140
+#EXTINF:-1 tvg-id="CETV2" tvg-name="CETV2" tvg-logo="https://iptv.zsdc.eu.org/logo/CETV2.png" group-title="其他",CETV-2
+http://192.168.100.1:4022/udp/239.11.0.246:5140
+#EXTINF:-1 tvg-id="中学生" tvg-name="中学生" group-title="其他",中学生
+http://192.168.100.1:4022/udp/239.11.0.247:5140
+#EXTINF:-1 tvg-id="CETV-4" tvg-name="CETV-4" tvg-logo="https://iptv.zsdc.eu.org/logo/CETV4.png" group-title="其他",CETV-4
+http://192.168.100.1:4022/udp/239.11.0.248:5140
+#EXTINF:-1 tvg-id="山东教育" tvg-name="山东教育" group-title="其他",山东教育
+http://192.168.100.1:4022/udp/239.11.0.140:5140
+#EXTINF:-1 tvg-id="安多卫视" tvg-name="安多卫视" group-title="卫视",安多卫视
+http://192.168.100.1:4022/udp/239.11.0.124:5140
+#EXTINF:-1 tvg-id="星空购物" tvg-name="星空购物" group-title="其他",星空购物
+http://192.168.100.1:4022/udp/239.11.0.125:5140
+#EXTINF:-1 tvg-id="睛彩篮球" tvg-name="睛彩篮球" group-title="其他",睛彩篮球
+http://192.168.100.1:4022/udp/239.11.0.122:5140
+#EXTINF:-1 tvg-id="睛彩竞技" tvg-name="睛彩竞技" group-title="其他",睛彩竞技
+http://192.168.100.1:4022/udp/239.10.0.224:5140
+#EXTINF:-1 tvg-id="中国交通" tvg-name="中国交通" tvg-logo="https://iptv.zsdc.eu.org/logo/中国交通.png" group-title="其他",中国交通
+http://192.168.100.1:4022/udp/239.10.0.143:5140
+#EXTINF:-1 tvg-id="CGTN西班牙语" tvg-name="CGTN西班牙语" group-title="其他",CGTN西班牙语
+http://192.168.100.1:4022/udp/239.11.0.79:5140
+#EXTINF:-1 tvg-id="CGTN法语" tvg-name="CGTN法语" tvg-logo="https://iptv.zsdc.eu.org/logo/CGTN法语.png" group-title="其他",CGTN法语
+http://192.168.100.1:4022/udp/239.11.0.80:5140
+#EXTINF:-1 tvg-id="CGTN阿拉伯语" tvg-name="CGTN阿拉伯语" group-title="其他",CGTN阿拉伯语
+http://192.168.100.1:4022/udp/239.11.0.81:5140
+#EXTINF:-1 tvg-id="CGTN俄语" tvg-name="CGTN俄语" group-title="其他",CGTN俄语
+http://192.168.100.1:4022/udp/239.11.0.82:5140
+#EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/厦门卫视.png" group-title="卫视",厦门卫视
+http://192.168.100.1:4022/udp/239.11.0.83:5140
+#EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://iptv.zsdc.eu.org/logo/三沙卫视.png" group-title="卫视",三沙卫视
+http://192.168.100.1:4022/udp/239.11.0.84:5140
+#EXTINF:-1 tvg-id="北京纪实科教" tvg-name="北京纪实科教" tvg-logo="https://iptv.zsdc.eu.org/logo/北京纪实科教.png" group-title="其他",北京纪实科教
+http://192.168.100.1:4022/udp/239.11.0.126:5140
+#EXTINF:-1 tvg-id="睛彩青少" tvg-name="睛彩青少" group-title="其他",睛彩青少
+http://192.168.100.1:4022/udp/239.10.0.130:5140
+#EXTINF:-1 tvg-id="睛彩广场舞" tvg-name="睛彩广场舞" group-title="其他",睛彩广场舞
+http://192.168.100.1:4022/udp/239.10.0.131:5140

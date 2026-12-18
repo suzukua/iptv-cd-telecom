@@ -1,9 +1,20 @@
 
 export async function onRequest(context) {
-    if (!context.params.domain){
-        return new Response(`udpxy参数错误，例：https://iptv.zsdc.eu.org/udpxy/192.168.100.1:4022`);
+    let paths = context.params.domain || [];
+    // 只允许一级或两级路径
+    if (paths.length > 2) {
+        return new Response("参数错误，请参考文档" + JSON.stringify(paths), { status: 404 });
     }
-    const response = await fetch(`https://iptv.zsdc.eu.org/home/udpxy_iptv.m3u8`, {
+    if (paths.length === 2 && !['cu', 'cmcc'].includes(paths[1])) {
+        return new Response(`参数错误: ${paths[1]}，请参考文档`, { status: 404 });
+    }
+    let fileName = 'udpxy_iptv.m3u8';
+    if (paths[1] === 'cu') {
+        fileName = 'cu_udpxy_iptv.m3u8';
+    } else if (paths[1] === 'cmcc') {
+        fileName = 'cmcc_udpxy_iptv.m3u8';
+    }
+    const response = await fetch(`https://iptv.zsdc.eu.org/home/${fileName}`, {
         method: 'GET',
     });
     let m3uText = await response.text();
@@ -11,7 +22,7 @@ export async function onRequest(context) {
     if (url.searchParams.get("aptv")) {
         m3uText = m3uText.replaceAll("{utc:YmdHMS}-{utcend:YmdHMS}", "${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}")
     }
-    const parts = context.params.domain.split('-');
+    const parts = paths[0].split('-');
     const schema = parts.length > 1 ? parts[0] : 'http';
     const domain = parts.length > 1 ? parts[1] : parts[0];
     m3uText = m3uText.replaceAll("http://192.168.100.1:4022", `${schema}://${domain}`)
@@ -47,7 +58,6 @@ export async function onRequest(context) {
                 if (!line.startsWith("#")) drop = false  // URL行之后重置
             }
         }
-
         m3uText = out.join("\n")
     }
 
