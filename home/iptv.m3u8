@@ -1,4 +1,4 @@
-#EXTM3U name="成都电信IPTV - 2026-12-24 07:11:13" x-tvg-url="https://epg.zsdc.eu.org/t.xml.gz"
+#EXTM3U name="成都电信IPTV - 2026-12-26 07:11:13" x-tvg-url="https://epg.zsdc.eu.org/t.xml.gz"
 #KODIPROP:inputstream=inputstream.ffmpegdirect
 #EXTINF:-1 tvg-logo="https://iptv.zsdc.eu.org/logo/CCTV1.png" tvg-id="CCTV1" tvg-name="CCTV1" catchup="append" catchup-days="5" catchup-source="?playseek={utc:YmdHMS}-{utcend:YmdHMS}" group-title="CCTV",CCTV1
 rtsp://182.139.234.40/PLTV/88888896/224/3221228807/10000100000000060000000003732597_0.smil
@@ -345,6 +345,9 @@ rtsp://182.139.234.40/PLTV/88888895/224/3221227938/10000100000000060000000003714
 #EXTINF:-1 tvg-logo="" tvg-id="戏曲精选专区" tvg-name="戏曲精选专区" group-title="其他",戏曲精选专区
 rtsp://182.139.234.40/PLTV/88888893/224/3221228397/10000100000000060000000004900703_0.smil
 #KODIPROP:inputstream=inputstream.ffmpegdirect
+#EXTINF:-1 tvg-logo="" tvg-id="剧有引力" tvg-name="剧有引力" group-title="其他",剧有引力
+rtsp://182.139.234.40/PLTV/88888896/224/3221228855/789342552.smil
+#KODIPROP:inputstream=inputstream.ffmpegdirect
 #EXTINF:-1 tvg-logo="" tvg-id="魅力时尚专区" tvg-name="魅力时尚专区" catchup="append" catchup-days="5" catchup-source="?playseek={utc:YmdHMS}-{utcend:YmdHMS}" group-title="其他",魅力时尚专区
 rtsp://182.139.234.40/PLTV/88888888/224/3221226503/10000100000000060000000000076469_0.smil
 #KODIPROP:inputstream=inputstream.ffmpegdirect
@@ -357,17 +360,26 @@ rtsp://182.139.234.40/PLTV/88888888/224/3221226199/00000100000000060000000000035
 #EXTINF:-1 tvg-logo="https://iptv.zsdc.eu.org/logo/游戏风云.png" tvg-id="游戏风云" tvg-name="游戏风云" catchup="append" catchup-days="5" catchup-source="?playseek={utc:YmdHMS}-{utcend:YmdHMS}" group-title="其他",游戏风云
 rtsp://182.139.234.40/PLTV/88888888/224/3221226193/00000100000000060000000000035189_0.smil
 #KODIPROP:inputstream=inputstream.ffmpegdirect
+#EXTINF:-1 tvg-logo="" tvg-id="视界综合" tvg-name="视界综合" group-title="其他",视界综合
+rtsp://182.139.234.40/PLTV/88888896/224/3221228872/789342775.smil
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#EXTINF:-1 tvg-logo="" tvg-id="家庭理财" tvg-name="家庭理财" group-title="其他",家庭理财
+rtsp://182.139.234.40/PLTV/88888893/224/3221228766/757343144.smil
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#EXTINF:-1 tvg-logo="" tvg-id="悦享剧场" tvg-name="悦享剧场" group-title="其他",悦享剧场
+rtsp://182.139.234.40/PLTV/88888896/224/3221228946/789342556.smil
+#KODIPROP:inputstream=inputstream.ffmpegdirect
 #EXTINF:-1 tvg-logo="" tvg-id="墨宝专区" tvg-name="墨宝专区" group-title="其他",墨宝专区
 rtsp://182.139.234.40/PLTV/88888895/224/3221227975/10000100000000060000000003715620_0.smil
 #KODIPROP:inputstream=inputstream.ffmpegdirect
 #EXTINF:-1 tvg-logo="" tvg-id="军事专区" tvg-name="军事专区" group-title="其他",军事专区
 rtsp://182.139.234.40/PLTV/88888895/224/3221227910/10000100000000060000000003714451_0.smil
 #KODIPROP:inputstream=inputstream.ffmpegdirect
-#EXTINF:-1 tvg-logo="" tvg-id="家庭理财" tvg-name="家庭理财" group-title="其他",家庭理财
-rtsp://182.139.234.40/PLTV/88888893/224/3221228766/757343144.smil
-#KODIPROP:inputstream=inputstream.ffmpegdirect
 #EXTINF:-1 tvg-logo="" tvg-id="看天下精选专区" tvg-name="看天下精选专区" group-title="其他",看天下精选专区
 rtsp://182.139.234.40/PLTV/88888893/224/3221228911/770478540.smil
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#EXTINF:-1 tvg-logo="" tvg-id="悠享生活" tvg-name="悠享生活" group-title="其他",悠享生活
+rtsp://182.139.234.40/PLTV/88888896/224/3221228818/789342665.smil
 #KODIPROP:inputstream=inputstream.ffmpegdirect
 #EXTINF:-1 tvg-logo="" tvg-id="收视指南专区" tvg-name="收视指南专区" group-title="其他",收视指南专区
 rtsp://182.139.234.40/PLTV/88888888/224/3221226048/10000100000000060000000000076474_0.smil
@@ -375,23 +387,11 @@ rtsp://182.139.234.40/PLTV/88888888/224/3221226048/10000100000000060000000000076
 #EXTINF:-1 tvg-logo="" tvg-id="蓉城先锋专区" tvg-name="蓉城先锋专区" group-title="其他",蓉城先锋专区
 rtsp://182.139.234.40/PLTV/88888895/224/3221226330/10000100000000060000000000507274_0.smil
 #KODIPROP:inputstream=inputstream.ffmpegdirect
-#EXTINF:-1 tvg-logo="" tvg-id="CGTN西班牙语" tvg-name="CGTN西班牙语" catchup="append" catchup-days="5" catchup-source="?playseek={utc:YmdHMS}-{utcend:YmdHMS}" group-title="其他",CGTN西班牙语
-rtsp://182.139.234.40/PLTV/88888896/224/3221228874/764702881.smil
-#KODIPROP:inputstream=inputstream.ffmpegdirect
-#EXTINF:-1 tvg-logo="https://iptv.zsdc.eu.org/logo/CGTN法语.png" tvg-id="CGTN法语" tvg-name="CGTN法语" catchup="append" catchup-days="5" catchup-source="?playseek={utc:YmdHMS}-{utcend:YmdHMS}" group-title="其他",CGTN法语
-rtsp://182.139.234.40/PLTV/88888896/224/3221228753/764702963.smil
-#KODIPROP:inputstream=inputstream.ffmpegdirect
-#EXTINF:-1 tvg-logo="" tvg-id="CGTN纪录" tvg-name="CGTN纪录" catchup="append" catchup-days="5" catchup-source="?playseek={utc:YmdHMS}-{utcend:YmdHMS}" group-title="其他",CGTN纪录
-rtsp://182.139.234.40/PLTV/88888896/224/3221228820/778771674.smil
-#KODIPROP:inputstream=inputstream.ffmpegdirect
-#EXTINF:-1 tvg-logo="" tvg-id="CGTN阿拉伯语" tvg-name="CGTN阿拉伯语" catchup="append" catchup-days="5" catchup-source="?playseek={utc:YmdHMS}-{utcend:YmdHMS}" group-title="其他",CGTN阿拉伯语
-rtsp://182.139.234.40/PLTV/88888896/224/3221228916/778771746.smil
-#KODIPROP:inputstream=inputstream.ffmpegdirect
 #EXTINF:-1 tvg-logo="" tvg-id="4K视界专区" tvg-name="4K视界专区" group-title="其他",4K视界专区
 rtsp://182.139.234.40/PLTV/88888893/224/3221228685/750260599.smil
 #KODIPROP:inputstream=inputstream.ffmpegdirect
-#EXTINF:-1 tvg-logo="" tvg-id="CGTN俄语" tvg-name="CGTN俄语" catchup="append" catchup-days="5" catchup-source="?playseek={utc:YmdHMS}-{utcend:YmdHMS}" group-title="其他",CGTN俄语
-rtsp://182.139.234.40/PLTV/88888896/224/3221228842/778771953.smil
+#EXTINF:-1 tvg-logo="" tvg-id="CGTN西班牙语" tvg-name="CGTN西班牙语" catchup="append" catchup-days="5" catchup-source="?playseek={utc:YmdHMS}-{utcend:YmdHMS}" group-title="其他",CGTN西班牙语
+rtsp://182.139.234.40/PLTV/88888896/224/3221228874/764702881.smil
 #KODIPROP:inputstream=inputstream.ffmpegdirect
 #EXTINF:-1 tvg-logo="https://iptv.zsdc.eu.org/logo/东方财经.png" tvg-id="东方财经" tvg-name="东方财经" catchup="append" catchup-days="5" catchup-source="?playseek={utc:YmdHMS}-{utcend:YmdHMS}" group-title="其他",东方财经
 rtsp://182.139.234.40/PLTV/88888893/224/3221228614/701208658.smil
@@ -399,8 +399,20 @@ rtsp://182.139.234.40/PLTV/88888893/224/3221228614/701208658.smil
 #EXTINF:-1 tvg-logo="" tvg-id="4K纪实专区" tvg-name="4K纪实专区" group-title="其他",4K纪实专区
 rtsp://182.139.234.40/PLTV/88888893/224/3221228822/770478771.smil
 #KODIPROP:inputstream=inputstream.ffmpegdirect
+#EXTINF:-1 tvg-logo="https://iptv.zsdc.eu.org/logo/CGTN法语.png" tvg-id="CGTN法语" tvg-name="CGTN法语" catchup="append" catchup-days="5" catchup-source="?playseek={utc:YmdHMS}-{utcend:YmdHMS}" group-title="其他",CGTN法语
+rtsp://182.139.234.40/PLTV/88888896/224/3221228753/764702963.smil
+#KODIPROP:inputstream=inputstream.ffmpegdirect
 #EXTINF:-1 tvg-logo="" tvg-id="4K少儿专区" tvg-name="4K少儿专区" group-title="其他",4K少儿专区
 rtsp://182.139.234.40/PLTV/88888893/224/3221228763/770478584.smil
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#EXTINF:-1 tvg-logo="" tvg-id="CGTN纪录" tvg-name="CGTN纪录" catchup="append" catchup-days="5" catchup-source="?playseek={utc:YmdHMS}-{utcend:YmdHMS}" group-title="其他",CGTN纪录
+rtsp://182.139.234.40/PLTV/88888896/224/3221228820/778771674.smil
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#EXTINF:-1 tvg-logo="" tvg-id="CGTN阿拉伯语" tvg-name="CGTN阿拉伯语" catchup="append" catchup-days="5" catchup-source="?playseek={utc:YmdHMS}-{utcend:YmdHMS}" group-title="其他",CGTN阿拉伯语
+rtsp://182.139.234.40/PLTV/88888896/224/3221228916/778771746.smil
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#EXTINF:-1 tvg-logo="" tvg-id="CGTN俄语" tvg-name="CGTN俄语" catchup="append" catchup-days="5" catchup-source="?playseek={utc:YmdHMS}-{utcend:YmdHMS}" group-title="其他",CGTN俄语
+rtsp://182.139.234.40/PLTV/88888896/224/3221228842/778771953.smil
 #KODIPROP:inputstream=inputstream.ffmpegdirect
 #EXTINF:-1 tvg-logo="https://iptv.zsdc.eu.org/logo/都市剧场.png" tvg-id="都市剧场" tvg-name="都市剧场" group-title="其他",都市剧场
 rtsp://182.139.234.40/PLTV/446/224/3221228448/656044391.smil
@@ -423,8 +435,14 @@ rtsp://182.139.234.40/PLTV/446/224/3221228594/694519708.smil
 #EXTINF:-1 tvg-logo="" tvg-id="4K乐享超清专区" tvg-name="4K乐享超清专区" group-title="其他",4K乐享超清专区
 rtsp://182.139.234.40/PLTV/446/224/3221228646/690652062.smil
 #KODIPROP:inputstream=inputstream.ffmpegdirect
+#EXTINF:-1 tvg-logo="https://iptv.zsdc.eu.org/logo/茶频道.png" tvg-id="茶频道" tvg-name="茶频道" group-title="其他",茶频道
+rtsp://182.139.234.40/PLTV/446/224/3221228681/694512629.smil
+#KODIPROP:inputstream=inputstream.ffmpegdirect
 #EXTINF:-1 tvg-logo="https://iptv.zsdc.eu.org/logo/书画频道.png" tvg-id="书画频道" tvg-name="书画频道" group-title="其他",书画频道
 rtsp://182.139.234.40/PLTV/446/224/3221228623/736363024.smil
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#EXTINF:-1 tvg-logo="" tvg-id="乐龄学堂专区" tvg-name="乐龄学堂专区" group-title="其他",乐龄学堂专区
+rtsp://182.139.234.40/PLTV/446/224/3221228582/686531562.smil
 #KODIPROP:inputstream=inputstream.ffmpegdirect
 #EXTINF:-1 tvg-logo="https://iptv.zsdc.eu.org/logo/乐游.png" tvg-id="乐游" tvg-name="乐游" group-title="其他",乐游
 rtsp://182.139.234.40/PLTV/446/224/3221228716/735196564.smil
@@ -435,14 +453,8 @@ rtsp://182.139.234.40/PLTV/446/224/3221228649/735196578.smil
 #EXTINF:-1 tvg-logo="https://iptv.zsdc.eu.org/logo/法治天地.png" tvg-id="法治天地" tvg-name="法治天地" group-title="其他",法治天地
 rtsp://182.139.234.40/PLTV/446/224/3221228672/735199494.smil
 #KODIPROP:inputstream=inputstream.ffmpegdirect
-#EXTINF:-1 tvg-logo="https://iptv.zsdc.eu.org/logo/茶频道.png" tvg-id="茶频道" tvg-name="茶频道" group-title="其他",茶频道
-rtsp://182.139.234.40/PLTV/446/224/3221228681/694512629.smil
-#KODIPROP:inputstream=inputstream.ffmpegdirect
 #EXTINF:-1 tvg-logo="https://iptv.zsdc.eu.org/logo/中国天气.png" tvg-id="中国天气" tvg-name="中国天气" group-title="其他",中国天气
 rtsp://182.139.234.40/PLTV/446/224/3221228684/736360167.smil
-#KODIPROP:inputstream=inputstream.ffmpegdirect
-#EXTINF:-1 tvg-logo="" tvg-id="乐龄学堂专区" tvg-name="乐龄学堂专区" group-title="其他",乐龄学堂专区
-rtsp://182.139.234.40/PLTV/446/224/3221228582/686531562.smil
 #KODIPROP:inputstream=inputstream.ffmpegdirect
 #EXTINF:-1 tvg-logo="https://iptv.zsdc.eu.org/logo/四海钓鱼.png" tvg-id="四海钓鱼" tvg-name="四海钓鱼" group-title="其他",四海钓鱼
 rtsp://182.139.234.40/PLTV/446/224/3221228689/736367335.smil
