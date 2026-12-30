@@ -1,4 +1,4 @@
-#EXTM3U name="成都电信IPTV - 2026-12-29 07:11:13" x-tvg-url="https://epg.zsdc.eu.org/t.xml.gz"
+#EXTM3U name="成都电信IPTV - 2026-12-31 07:11:22" x-tvg-url="https://epg.zsdc.eu.org/t.xml.gz"
 #KODIPROP:inputstream=inputstream.ffmpegdirect
 #EXTINF:-1 tvg-logo="https://iptv.zsdc.eu.org/logo/CCTV1.png" tvg-id="CCTV1" tvg-name="CCTV1" catchup="append" catchup-days="5" catchup-source="?playseek={utc:YmdHMS}-{utcend:YmdHMS}" group-title="CCTV",CCTV1
 rtsp://182.139.234.40/PLTV/88888896/224/3221228807/10000100000000060000000003732597_0.smil
@@ -422,6 +422,9 @@ rtsp://182.139.234.40/PLTV/446/224/3221228502/656570997.smil
 #KODIPROP:inputstream=inputstream.ffmpegdirect
 #EXTINF:-1 tvg-logo="" tvg-id="求索频道" tvg-name="求索频道" group-title="其他",求索频道
 rtsp://182.139.234.40/PLTV/446/224/3221228494/654861653.smil
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#EXTINF:-1 tvg-logo="" tvg-id="智力体育" tvg-name="智力体育" group-title="其他",智力体育
+rtsp://182.139.234.40/PLTV/446/224/3221228497/656044375.smil
 #KODIPROP:inputstream=inputstream.ffmpegdirect
 #EXTINF:-1 tvg-logo="https://iptv.zsdc.eu.org/logo/环球旅游.png" tvg-id="环球旅游" tvg-name="环球旅游" group-title="其他",环球旅游
 rtsp://182.139.234.40/PLTV/446/224/3221228471/656044603.smil
